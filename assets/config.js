@@ -22,7 +22,7 @@ window.APPBOX_CONFIG = {
 
   /* 百度统计站点 ID：hm.js? 后面那一串。留空则不加载统计代码。
      填好后，打开程序详情会在百度统计「事件分析」里记录一条 应用 / 打开详情 / <程序id>。*/
-  baiduId: '',
+  baiduId: '7da7c4f3b31ca1b07ad6be8211f38aa7',
 
   /* GitHub 仓库信息：上线前填成你自己的 */
   owner: 'feifeigongzhu123',
