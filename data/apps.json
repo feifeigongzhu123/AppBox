@@ -1,52 +1,5 @@
 [
   {
-    "id": "wishwell",
-    "name": "许愿池",
-    "tagline": "写下一个愿望，它会变成一盏只属于你的灯",
-    "icon": "assets/icons/wishwell.svg",
-    "accent": "#6d5efc",
-    "category": "生活记录",
-    "tags": [
-      "许愿",
-      "愿望",
-      "记录",
-      "日记"
-    ],
-    "kind": "link",
-    "url": "https://feifeigongzhu123.pythonanywhere.com/",
-    "embed": false,
-    "featured": false,
-    "free": true,
-    "description": "每天写下一个愿望，它会变成一盏只属于你的灯。愿望在服务器端加密保存，只有你自己能看见。",
-    "usage": [
-      {
-        "title": "打开许愿池",
-        "text": "点首页顶部的许愿池卡片，或导航栏的「许愿」，会在新窗口打开。"
-      },
-      {
-        "title": "创建你的愿望册",
-        "text": "按页面提示生成个人愿望册，密钥会保存在你自己的浏览器里。"
-      },
-      {
-        "title": "每天写一个愿望",
-        "text": "写下的愿望会变成一盏灯，积累起来就是你的愿望时间线。"
-      },
-      {
-        "title": "回来查看",
-        "text": "之后再打开，用同一份本地密钥就能看到自己的全部愿望。"
-      }
-    ],
-    "tips": [
-      "愿望内容加密保存，服务端只能审核、不能还原成明文给你看。",
-      "密钥存在当前浏览器，清站点数据或换设备可能无法再打开原来的愿望册。",
-      "许愿池是独立站点，有自己的使用规则。"
-    ],
-    "version": "",
-    "updated": "2026-12-04",
-    "size": 0,
-    "download": false
-  },
-  {
     "id": "zhiyuanbao",
     "name": "志愿宝",
     "tagline": "分数够不够、冲稳保怎么填？用 2022–2025 录取数据查一查",
@@ -334,6 +287,53 @@
     ],
     "version": "1.1.0",
     "updated": "2026-11-19",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "wishwell",
+    "name": "许愿池",
+    "tagline": "写下一个愿望，它会变成一盏只属于你的灯",
+    "icon": "assets/icons/wishwell.svg",
+    "accent": "#6d5efc",
+    "category": "生活记录",
+    "tags": [
+      "许愿",
+      "愿望",
+      "记录",
+      "日记"
+    ],
+    "kind": "link",
+    "url": "https://feifeigongzhu123.pythonanywhere.com/",
+    "embed": false,
+    "featured": false,
+    "free": true,
+    "description": "每天写下一个愿望，它会变成一盏只属于你的灯。愿望在服务器端加密保存，只有你自己能看见。",
+    "usage": [
+      {
+        "title": "打开许愿池",
+        "text": "点首页顶部的许愿池卡片，或导航栏的「许愿」，会在新窗口打开。"
+      },
+      {
+        "title": "创建你的愿望册",
+        "text": "按页面提示生成个人愿望册，密钥会保存在你自己的浏览器里。"
+      },
+      {
+        "title": "每天写一个愿望",
+        "text": "写下的愿望会变成一盏灯，积累起来就是你的愿望时间线。"
+      },
+      {
+        "title": "回来查看",
+        "text": "之后再打开，用同一份本地密钥就能看到自己的全部愿望。"
+      }
+    ],
+    "tips": [
+      "愿望内容加密保存，服务端只能审核、不能还原成明文给你看。",
+      "密钥存在当前浏览器，清站点数据或换设备可能无法再打开原来的愿望册。",
+      "许愿池是独立站点，有自己的使用规则。"
+    ],
+    "version": "",
+    "updated": "2026-12-04",
     "size": 0,
     "download": false
   }
