@@ -306,7 +306,7 @@
     ],
     "kind": "web",
     "url": "https://feifeigongzhu123.pythonanywhere.com/",
-    "embed": false,
+    "embed": true,
     "featured": true,
     "free": true,
     "description": "WishWell 是一个只属于你的愿望册：用昵称和密码打开，写下今天的愿望，它会变成一盏灯漂在星光池里。每本愿望册每天可以许一个愿望，愿望正文加密保存在服务器；支持按愿望内容触发不同特效，比如金币雨、雪花、爱心、暖灯、音符和星河。",
