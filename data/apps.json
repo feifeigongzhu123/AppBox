@@ -289,5 +289,54 @@
     "updated": "2026-11-19",
     "size": 0,
     "download": false
+  },
+  {
+    "id": "wishwell",
+    "name": "WishWell 我的愿望册",
+    "tagline": "写下今天的愿望，让它化作星光漂在池中",
+    "icon": "assets/icons/wishwell.svg",
+    "accent": "#f6c453",
+    "category": "初高中通用",
+    "tags": [
+      "许愿",
+      "愿望册",
+      "星光",
+      "每日一愿",
+      "加密"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.pythonanywhere.com/",
+    "repo": "https://github.com/feifeigongzhu123/wishwell",
+    "embed": false,
+    "featured": true,
+    "free": true,
+    "description": "WishWell 是一个只属于你的愿望册：用昵称和密码打开，写下今天的愿望，它会变成一盏灯漂在星光池里。每本愿望册每天可以许一个愿望，愿望正文加密保存在服务器；支持按愿望内容触发不同特效，比如金币雨、雪花、爱心、暖灯、音符和星河。",
+    "usage": [
+      {
+        "title": "打开 WishWell",
+        "text": "点「打开链接」在新窗口进入。站点禁止 iframe 嵌入，所以不会在 AppBox 里直接打开。"
+      },
+      {
+        "title": "输入昵称和密码",
+        "text": "昵称全站唯一，密码至少 4 位；换手机时用同一组昵称和密码打开同一本愿望册。"
+      },
+      {
+        "title": "写下愿望",
+        "text": "可以直接写，也可以点快捷愿望或流行表情。每天每本愿望册只能许一个愿望。"
+      },
+      {
+        "title": "看内容特效",
+        "text": "愿望会根据内容触发不同效果：发财→金币雨、下雪→雪花、喜欢→爱心、家人→暖灯、音乐→音符、梦想→星河。"
+      }
+    ],
+    "tips": [
+      "愿望每天只能许一次，第二天再来。",
+      "忘记密码无法找回，只能由管理员删除愿望册。",
+      "WishWell 需要后端，不能放 GitHub Pages；当前线上地址在 PythonAnywhere 免费实例，访问可能稍慢。"
+    ],
+    "updated": "2026-12-04",
+    "size": 0,
+    "download": false,
+    "version": "1.0.0"
   }
 ]
