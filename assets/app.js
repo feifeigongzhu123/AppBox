@@ -405,10 +405,6 @@
       actions += '<button class="btn primary" type="button" disabled>暂未上线</button>';
     }
     actions += '<button class="btn ghost" id="actCopy" type="button">🔗 复制链接</button>';
-    if (app.repo && /^https?:\/\//i.test(app.repo)) {
-      actions +=
-        '<a class="btn ghost" href="' + esc(app.repo) + '" target="_blank" rel="noopener">⌘ 源码仓库</a>';
-    }
 
     const metaHtml = metaRows
       .map(row =>
