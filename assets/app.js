@@ -375,11 +375,14 @@
     if (app.version) metaRows.push(['版本', app.version]);
     if (app.updated) metaRows.push(['更新', app.updated]);
     if (download && app.size) metaRows.push(['大小', formatBytes(app.size)]);
-    const externalWeb = kind === 'web' && isExternal(app.url);
-    metaRows.push([
-      '打开方式',
-      download ? '下载文件' : external ? '外部链接' : externalWeb ? '站内嵌入' : '站内运行'
-    ]);
+    const openMode = download
+      ? '下载文件'
+      : external
+        ? '外部链接'
+        : canEmbed
+          ? '站内嵌入'
+          : '新窗口打开';
+    metaRows.push(['打开方式', openMode]);
 
     let actions = '';
     if (app.url) {
@@ -402,6 +405,10 @@
       actions += '<button class="btn primary" type="button" disabled>暂未上线</button>';
     }
     actions += '<button class="btn ghost" id="actCopy" type="button">🔗 复制链接</button>';
+    if (app.repo && /^https?:\/\//i.test(app.repo)) {
+      actions +=
+        '<a class="btn ghost" href="' + esc(app.repo) + '" target="_blank" rel="noopener">⌘ 源码仓库</a>';
+    }
 
     const metaHtml = metaRows
       .map(row =>
