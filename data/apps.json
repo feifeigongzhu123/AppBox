@@ -296,7 +296,7 @@
     "tagline": "写下今天的愿望，让它化作星光漂在池中",
     "icon": "assets/icons/wishwell.svg",
     "accent": "#f6c453",
-    "category": "初高中通用",
+    "category": "心愿",
     "tags": [
       "许愿",
       "愿望册",
@@ -306,7 +306,6 @@
     ],
     "kind": "web",
     "url": "https://feifeigongzhu123.pythonanywhere.com/",
-    "repo": "https://github.com/feifeigongzhu123/wishwell",
     "embed": false,
     "featured": true,
     "free": true,
