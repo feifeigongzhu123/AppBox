@@ -58,11 +58,25 @@ python -c "import hashlib;print(hashlib.sha256(('appbox-v1:'+'新密码').encode
 
 ## 使用统计
 
-卡片和详情页的「点击次数」来自 [Vercount](https://vercount.one) 公共计数器，无需注册、没有 Cookie。
-按进入程序详情页的次数累计；同一人多次进入会重复计数，**不是独立访客数**。
-数字会缓存在本机，统计服务不可用时保留上次结果或显示「—」，不影响页面。
-新访客第一次看不到数字时，进入一次程序详情就会获取并显示。
-计数路径带 `statsVersion`（`assets/config.js`），换一个值即可从 0 重新统计。
+统计用 **百度统计**，国内可访问、免费、访客不需要 VPN。
+
+接入步骤：
+
+1. 在 https://tongji.baidu.com 添加站点，域名填 `feifeigongzhu123.github.io`
+2. 验证方式选「HTML 标签验证」，把得到的 `<meta name="baidu-site-verification" content="...">`
+   取消 `index.html` 头部的注释并填入验证码，推送后回车验证
+3. 验证通过后，百度会给一段统计代码 `https://hm.baidu.com/hm.js?<一串ID>`
+4. 把这串 ID 填到 `assets/config.js` 的 `baiduId`
+
+之后每次打开某个程序详情页，会上报事件：
+
+- 分类：`应用`
+- 动作：`打开详情`
+- 标签：程序 id（如 `wuli`）
+
+在百度统计后台「事件分析」里按标签分组，就能看到每个程序被打开多少次、多少访客。
+
+数字只在统计后台查看，页面卡片上不显示。
 
 ## 首次打开较慢
 

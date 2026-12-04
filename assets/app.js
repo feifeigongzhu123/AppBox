@@ -29,9 +29,6 @@
 
   const state = { query: '', category: '全部' };
   const VERSION_TTL = 5 * 60 * 1000;
-  const STATS_API = 'https://events.vercount.one/api/v2/log';
-  const STATS_TIMEOUT = 5000;
-  const CLICK_CACHE = 'appbox-clicks:';
   const APP_ALIASES = { qingyun: 'zhiyuanbao' };
 
   const $ = sel => document.querySelector(sel);
@@ -291,10 +288,6 @@
           '<span class="cat-dot" style="background:' + esc(accent) + '"></span>' +
           '<span>' + esc(app.category || '未分类') + '</span>' +
           '<span class="card-foot-right">' +
-            '<span class="card-usage" data-usage="' + esc(app.id) + '"' +
-              (app.clicks ? '' : ' hidden') + ' title="全站累计点击次数">' +
-              (app.clicks ? esc(app.clicks) + ' 次' : '') +
-            '</span>' +
             (app.free ? '<span class="badge free">全免费</span>' : '') +
             (app.featured ? '<span class="badge">推荐</span>' : '') +
           '</span>' +
@@ -417,14 +410,6 @@
       )
       .join('');
 
-    const usageText =
-      typeof app.clicks === 'number'
-        ? (app.clicks > 0 ? app.clicks + ' 次' : '0 次')
-        : '—';
-    const usageRow =
-      '<div class="meta-row"><dt>点击次数</dt><dd data-usage="' +
-      esc(app.id) + '" title="全站累计点击次数">' + usageText + '</dd></div>';
-
     $('#view-app').innerHTML =
       '<div class="wrap detail">' +
         '<a class="back" href="#/">← 返回商店</a>' +
@@ -445,7 +430,7 @@
           '</article>' +
           '<aside class="panel side">' +
             (tips ? '<h3>小提示</h3><ul class="tips">' + tips + '</ul>' : '') +
-            '<dl class="meta">' + metaHtml + usageRow + '</dl>' +
+            '<dl class="meta">' + metaHtml + '</dl>' +
           '</aside>' +
         '</div>' +
       '</div>';
@@ -606,111 +591,28 @@
     }
   }
 
-  /* ---------------- 点击次数（Vercount，无需注册） ---------------- */
+  /* ---------------- 百度统计 ---------------- */
 
-  function readClickCount(id) {
-    try {
-      const raw = localStorage.getItem(CLICK_CACHE + id);
-      if (!raw) return null;
-      const data = JSON.parse(raw);
-      if (data && typeof data.value === 'number') return data.value;
-    } catch (err) {
-      /* ignore */
-    }
-    return null;
+  function analyticsId() {
+    return String(CONFIG.baiduId || '').trim();
   }
 
-  function writeClickCount(id, value) {
-    try {
-      localStorage.setItem(
-        CLICK_CACHE + id,
-        JSON.stringify({ value: value, t: Date.now() })
-      );
-    } catch (err) {
-      /* ignore */
-    }
+  function initAnalytics() {
+    const id = analyticsId();
+    if (!id) return;
+    window._hmt = window._hmt || [];
+    if (document.getElementById('appbox-baidu-hm')) return;
+    const script = document.createElement('script');
+    script.id = 'appbox-baidu-hm';
+    script.async = true;
+    script.src = 'https://hm.baidu.com/hm.js?' + encodeURIComponent(id);
+    document.head.appendChild(script);
   }
 
-  function paintClicks(id, value) {
-    const text = value > 0 ? value + ' 次' : '0 次';
-    document.querySelectorAll('[data-usage="' + id + '"]').forEach(el => {
-      if (el.classList.contains('card-usage')) {
-        el.textContent = value > 0 ? value + ' 次' : '';
-        el.hidden = !value;
-      } else {
-        el.textContent = text;
-      }
-    });
-  }
-
-  function clickStatsUrl(app) {
-    const base = (CONFIG.statsBase || location.origin + location.pathname)
-      .replace(/\/+$/, '');
-    return (
-      base +
-      '/stats/' +
-      encodeURIComponent(CONFIG.statsVersion || 'v1') +
-      '/' +
-      encodeURIComponent(app.id)
-    );
-  }
-
-  function loadCachedClicks() {
-    let changed = false;
-    apps.forEach(app => {
-      const cached = readClickCount(app.id);
-      if (cached !== null) {
-        app.clicks = cached;
-        changed = true;
-      }
-    });
-    if (changed) {
-      apps.forEach(app => {
-        if (typeof app.clicks === 'number') paintClicks(app.id, app.clicks);
-      });
-    }
-  }
-
-  async function postClickStats(url) {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), STATS_TIMEOUT);
-    try {
-      const response = await fetch(STATS_API, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ url: url, isNewUv: false }),
-        signal: controller.signal
-      });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      const data = await response.json();
-      const value = data && data.data ? Number(data.data.page_pv) : NaN;
-      return Number.isFinite(value) ? value : null;
-    } finally {
-      clearTimeout(timer);
-    }
-  }
-
-  async function trackClick(app) {
-    if (!app || !app.id) return;
-    const cached = readClickCount(app.id);
-    if (cached !== null) {
-      app.clicks = cached;
-      paintClicks(app.id, cached);
-    }
-    try {
-      let value = await postClickStats(clickStatsUrl(app));
-      if (value === null) {
-        await new Promise(resolve => setTimeout(resolve, 700));
-        value = await postClickStats(clickStatsUrl(app));
-      }
-      if (value !== null) {
-        app.clicks = value;
-        writeClickCount(app.id, value);
-        paintClicks(app.id, value);
-      }
-    } catch (err) {
-      /* 统计失败时保留缓存值，不影响页面 */
-    }
+  function trackAppEvent(app, action) {
+    if (!app || !app.id || !analyticsId()) return;
+    window._hmt = window._hmt || [];
+    window._hmt.push(['_trackEvent', '应用', action || '打开详情', app.id, 1]);
   }
 
   /* ---------------- 上传：口令 ---------------- */
@@ -1459,7 +1361,7 @@
         return;
       }
       renderDetail(app);
-      trackClick(app);
+      trackAppEvent(app, '打开详情');
       document.title = app.name + ' · ' + (CONFIG.siteName || 'AppBox');
     } else if (current.view === 'guide') {
       document.title = '使用指南 · ' + (CONFIG.siteName || 'AppBox');
@@ -1618,7 +1520,7 @@
     renderChips();
     route();
     checkVersions();
-    loadCachedClicks();
+    initAnalytics();
   }
 
   init();

@@ -7,6 +7,8 @@
   <meta name="description" content="AppBox — 一个属于你自己的程序盒子。程序存在自己的存储空间里，打开就能用，每个程序都附带使用方法。">
   <meta name="author" content="安得半日闲">
   <meta name="theme-color" content="#f5f6fa">
+  <!-- 百度统计站点验证：验证通过后把 content 换成百度给的验证码 -->
+  <!-- <meta name="baidu-site-verification" content=""> -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b7cfa'/%3E%3Crect x='8' y='8' width='7' height='7' rx='2' fill='white'/%3E%3Crect x='17' y='8' width='7' height='7' rx='2' fill='white'/%3E%3Crect x='8' y='17' width='7' height='7' rx='2' fill='white'/%3E%3Crect x='17' y='17' width='7' height='7' rx='2' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -354,8 +356,8 @@
             <dd>应用本身是直接加载原网址，升级发布后打开就是新版；AppBox 还会读取各站点的 VERSION 文件，自动更新详情页显示的版本号。浏览器或 Service Worker 可能缓存旧资源，必要时点站内窗口的「刷新」。</dd>
             <dt>第一次打开为什么慢？</dt>
             <dd>第一次要下载页面、脚本和音频，站内窗口会显示「正在加载…」。之后浏览器和应用自己的缓存会保留资源；支持离线的应用断网也能用。看到旧页面就点右上角「刷新」。</dd>
-            <dt>卡片上的「点击次数」怎么算？</dt>
-            <dd>按进入程序详情页的次数累计，使用 Vercount 公开计数器，不需要注册。同一人多次进入会重复计数，不是独立访客数；数字会缓存在本机，统计服务不可用时保留上次结果或显示「—」。</dd>
+            <dt>怎么看每个程序有多少人在用？</dt>
+            <dd>使用百度统计。每次打开程序详情页会上报一个事件（应用 / 打开详情 / 程序 id），在百度统计后台的「事件分析」里可以看每个程序的打开次数和访客数。数字在统计后台查看，页面卡片上不显示。</dd>
             <dt>上传的文件存在哪？怎么备份？</dt>
             <dd>网页程序在 <code>apps/</code>，下载文件在 <code>files/</code>，信息在 <code>data/apps.json</code>，都在仓库里。备份就是 <code>git clone</code> 或复制整个项目。</dd>
             <dt>密码能真正保护上传吗？</dt>
