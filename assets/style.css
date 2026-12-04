@@ -1539,3 +1539,89 @@ td:first-child { color: var(--text); white-space: nowrap; }
   .manage-list .btn { margin-left: auto; }
 }
 
+/* ---------------- 首页许愿池横幅 ---------------- */
+
+.wish-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 2px 0 24px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(109, 94, 252, 0.28);
+  background: linear-gradient(
+    120deg,
+    rgba(109, 94, 252, 0.13),
+    rgba(255, 207, 92, 0.1)
+  );
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.wish-banner:hover {
+  transform: translateY(-2px);
+  border-color: rgba(109, 94, 252, 0.5);
+  box-shadow: 0 14px 30px -18px rgba(109, 94, 252, 0.75);
+}
+
+.wish-banner-icon {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px -10px rgba(20, 24, 36, 0.6);
+}
+
+.wish-banner-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wish-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.wish-banner-text strong {
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.wish-banner-text span {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.wish-banner-cta {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  .wish-banner {
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 16px;
+  }
+  .wish-banner-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+  .wish-banner-text span {
+    font-size: 12px;
+  }
+  .wish-banner-cta {
+    font-size: 12px;
+  }
+}
