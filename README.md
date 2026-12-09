@@ -70,8 +70,10 @@
 | 化学动画课 | https://feifeigongzhu123.github.io/chemistry-course/ | 站内嵌入 / 新窗口 |
 | 英语背单词 1.9.0 | https://feifeigongzhu123.github.io/english-daily/ | 站内嵌入 / 新窗口 |
 | 越词通 1.1.0 | https://feifeigongzhu123.github.io/viet-daily/ | 站内嵌入 / 新窗口 |
+| 多屏跑马灯 1.1.0 | https://feifeigongzhu123.github.io/led-scroller/ | 站内嵌入 / 新窗口 |
+| 灯墙 | https://feifeigongzhu123.github.io/light-wall/ | 站内嵌入 / 新窗口 |
 
-许愿池排在列表最后；导航栏的「许愿」可以直接跳到它。
+许愿池排在越词通之后；导航栏的「许愿」可以直接跳到它。多屏跑马灯和灯墙是最后两个。
 
 详情页会读取各站点的 `VERSION` 文件，自动更新显示的版本号。应用内容本身是直接嵌入原网址，
 升级部署后打开就是新版；浏览器或 Service Worker 可能缓存旧资源，站内窗口右上角有「刷新」按钮。
