@@ -437,8 +437,154 @@
       "现场人多时，先把所有手机加入再统一亮起，效果更整齐。",
       "手机亮度调到最高、关掉自动锁屏。"
     ],
-    "version": "",
+    "version": "1.0.0",
     "updated": "2026-12-09",
+    "size": 0,
+    "download": false,
+    "versionUrl": "https://feifeigongzhu123.github.io/light-wall/VERSION"
+  },
+  {
+    "id": "wrongnotebook",
+    "name": "错题本",
+    "tagline": "错题拍下来，按遗忘曲线复习到会为止",
+    "icon": "assets/icons/wrongnotebook.svg",
+    "accent": "#c2703f",
+    "category": "学习工具",
+    "tags": [
+      "错题",
+      "复习",
+      "拍照识题",
+      "艾宾浩斯",
+      "学习"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/wrong-notebook/",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "私人错题本：把错题拍下来，自动识题、拆解解答、打上标签，再按艾宾浩斯遗忘曲线安排复习。首页看整体，错题本按标签翻，复习页到点提醒你该回顾哪几道。",
+    "usage": [
+      {
+        "title": "拍照录入",
+        "text": "在错题本里拍下题目，识别后可以补上答案和自己的错因。"
+      },
+      {
+        "title": "自动整理",
+        "text": "系统会拆解解答并打标签，方便按知识点、科目分类查看。"
+      },
+      {
+        "title": "按曲线复习",
+        "text": "到复习页看今天该回顾的题，标记掌握程度，下次间隔会自动拉长。"
+      },
+      {
+        "title": "设置",
+        "text": "在「设置」里调整偏好，也可以把它安装到主屏幕当独立应用用。"
+      }
+    ],
+    "tips": [
+      "拍照识题和解答依赖网络，识别不准时建议手动补充答案。",
+      "错题数据存在你自己的浏览器里，清除站点数据前先导出备份。",
+      "每天固定看一次复习页，比攒到周末一起看更有效。"
+    ],
+    "version": "",
+    "updated": "2026-12-11",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "dianziriji",
+    "name": "电子日记",
+    "tagline": "设一个本地口令，日记加密只存这台手机",
+    "icon": "assets/icons/dianziriji.svg",
+    "accent": "#1b4a63",
+    "category": "生活记录",
+    "tags": [
+      "日记",
+      "加密",
+      "本地",
+      "隐私",
+      "记录"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/dianzi-riji/",
+    "versionUrl": "https://feifeigongzhu123.github.io/dianzi-riji/VERSION",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "只存在这台设备上的电子日记。设一个本地口令，日记用 AES-256-GCM 加密后保存在浏览器里，不上传任何服务器；每次保存还会自动生成一份加密备份到下载目录。",
+    "usage": [
+      {
+        "title": "设置本地口令",
+        "text": "第一次打开先设口令并确认，口令只在这台设备使用，不会上传。"
+      },
+      {
+        "title": "写一篇",
+        "text": "点「写一篇」开始写，不用完整也不用写好，保存时自动加密。"
+      },
+      {
+        "title": "自动锁定",
+        "text": "可以在设置里选自动锁定时间，回来时用口令解锁。"
+      },
+      {
+        "title": "换机或备份",
+        "text": "用「导出备份」拿加密 JSON，到新设备用「导入备份」恢复；Markdown 导出是明文，只适合阅读和打印。"
+      }
+    ],
+    "tips": [
+      "口令无法找回，忘了就打不开原来的日记，请自己记牢。",
+      "清除浏览器数据、卸载或换手机前，一定先导出加密备份。",
+      "导出 Markdown 是明文，发给别人前注意内容。"
+    ],
+    "version": "1.3.0",
+    "updated": "2026-12-11",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "lumicard",
+    "name": "光笺 LumiCard",
+    "tagline": "上传一张照片，做成会动的电子贺卡",
+    "icon": "assets/icons/lumicard.svg",
+    "accent": "#6d2a7a",
+    "category": "生活记录",
+    "tags": [
+      "贺卡",
+      "GIF",
+      "照片",
+      "模板",
+      "生日"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/lumicard/",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "把照片做成会动的电子贺卡：99 款模板、4 套配色，覆盖日常、生日、加油、道别、心动、感谢、节日、搞怪、二次元、旅行、同学录。可以导出 2160×2880 的 PNG，或 480×640 的 GIF 动图。图片只在本地处理，不会上传。",
+    "usage": [
+      {
+        "title": "选模板",
+        "text": "先按场景挑一款模板，再选配色氛围。"
+      },
+      {
+        "title": "上传照片",
+        "text": "点「上传」选图，或者直接把图片拖进预览区。"
+      },
+      {
+        "title": "调整构图",
+        "text": "拖拽照片移动、滚轮缩放，可以加文字、换滤镜。"
+      },
+      {
+        "title": "导出",
+        "text": "要高清图就导出 PNG（2160×2880），要发聊天就导出 GIF（4 秒动图）。"
+      }
+    ],
+    "tips": [
+      "照片在本地处理，不会上传到任何服务器。",
+      "预览、PNG、GIF 三端渲染一致，导出效果和看到的一样。",
+      "动漫截图、表情包、随手拍都能直接用。"
+    ],
+    "version": "",
+    "updated": "2026-12-11",
     "size": 0,
     "download": false
   }
