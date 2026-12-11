@@ -542,7 +542,7 @@
   },
   {
     "id": "lumicard",
-    "name": "光笺 LumiCard",
+    "name": "电子贺卡",
     "tagline": "上传一张照片，做成会动的电子贺卡",
     "icon": "assets/icons/lumicard.svg",
     "accent": "#6d2a7a",

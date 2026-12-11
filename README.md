@@ -74,7 +74,7 @@
 | 灯墙 1.0.0 | https://feifeigongzhu123.github.io/light-wall/ | 站内嵌入 / 新窗口 |
 | 错题本 | https://feifeigongzhu123.github.io/wrong-notebook/ | 站内嵌入 / 新窗口 |
 | 电子日记 1.3.0 | https://feifeigongzhu123.github.io/dianzi-riji/ | 站内嵌入 / 新窗口 |
-| 光笺 LumiCard | https://feifeigongzhu123.github.io/lumicard/ | 站内嵌入 / 新窗口 |
+| 电子贺卡 | https://feifeigongzhu123.github.io/lumicard/ | 站内嵌入 / 新窗口 |
 
 许愿池排在越词通之后；导航栏的「许愿」可以直接跳到它。多屏跑马灯和灯墙是最后两个。
 
