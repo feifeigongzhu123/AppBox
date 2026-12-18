@@ -201,14 +201,38 @@
       });
   }
 
+  function coverMarkup(app, cls) {
+    if (!app.cover) return '';
+    return (
+      '<div class="' + cls + '" aria-hidden="true">' +
+        '<img src="' + esc(app.cover) + '" alt="" loading="lazy">' +
+      '</div>'
+    );
+  }
+
+  function cardArt(app, accent) {
+    if (app.cover) {
+      return (
+        '<div class="card-art has-img">' +
+          '<img src="' + esc(app.cover) + '" alt="" loading="lazy">' +
+          '<span class="card-arrow" aria-hidden="true">↗</span>' +
+        '</div>'
+      );
+    }
+    return (
+      '<div class="card-art" style="--app-accent:' + esc(accent) + '">' +
+        '<span class="card-art-glow" aria-hidden="true"></span>' +
+        iconMarkup(app, 'art-icon') +
+        '<span class="card-arrow" aria-hidden="true">↗</span>' +
+      '</div>'
+    );
+  }
+
   function cardHtml(app) {
     const accent = app.accent || '#5b7cfa';
     return (
-      '<a class="card" href="#/app/' + encodeURIComponent(app.id) + '">' +
-        '<div class="card-top">' +
-          iconMarkup(app) +
-          '<span class="card-arrow" aria-hidden="true">↗</span>' +
-        '</div>' +
+      '<a class="card has-art" href="#/app/' + encodeURIComponent(app.id) + '">' +
+        cardArt(app, accent) +
         '<div class="card-text">' +
           '<h3>' + esc(app.name) + '</h3>' +
           '<p>' + esc(app.tagline || '') + '</p>' +
@@ -340,6 +364,9 @@
     $('#view-app').innerHTML =
       '<div class="wrap detail">' +
         '<a class="back" href="#/">← 返回商店</a>' +
+        (app.cover
+          ? '<figure class="detail-cover"><img src="' + esc(app.cover) + '" alt="' + esc(app.name) + '"></figure>'
+          : '') +
         '<section class="detail-hero" style="--app-accent:' + esc(accent) + '">' +
           iconMarkup(app, 'big') +
           '<div class="detail-head">' +

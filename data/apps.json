@@ -96,33 +96,34 @@
     "download": false
   },
   {
-    "id": "wuli",
-    "name": "物理动画课",
+    "id": "wuli-junior",
+    "name": "初中物理动画课",
     "tagline": "公式抽象、实验做不了？3 步动画把过程讲透",
     "icon": "assets/icons/physics.svg",
+    "cover": "assets/covers/physics-junior.svg",
     "accent": "#6d5efc",
-    "category": "初高中通用",
+    "category": "初中",
     "tags": [
       "物理",
       "初中",
-      "高中",
       "动画",
-      "练习"
+      "练习",
+      "中考"
     ],
     "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/physics-course/",
-    "versionUrl": "https://feifeigongzhu123.github.io/physics-course/VERSION",
+    "url": "https://feifeigongzhu123.github.io/physics-junior-course/",
+    "versionUrl": "https://feifeigongzhu123.github.io/physics-junior-course/VERSION",
     "embed": true,
     "featured": false,
-    "description": "初中、高中物理动画精讲，共 209 个知识点：初中 85 点、高中 124 点，覆盖初中全册和高中必修、选择性必修。每个知识点有 3 步 2D 动画、语音讲解和 5 道真题改编练习，共 627 步动画、1045 道题。",
+    "description": "初中物理动画精讲，共 85 个知识点，覆盖八年级全册和九年级全册。每个知识点有 3 步 2D 动画、语音讲解和 5 道真题改编练习，共 255 步动画、425 道题。",
     "usage": [
       {
-        "title": "选学段",
-        "text": "在首页选择初中物理或高中物理课程。"
+        "title": "选章节",
+        "text": "按八年级、九年级的章节进入知识点。"
       },
       {
         "title": "看动画",
-        "text": "按章节进入知识点，点播放，动画和语音会同步讲解。"
+        "text": "点播放，动画和语音会同步讲解这一段的物理过程。"
       },
       {
         "title": "做练习",
@@ -136,10 +137,60 @@
     "tips": [
       "手机端动画区可以左右滑动，切换步骤时会自动定位到当前区域。",
       "语音按需加载，支持暂停、继续和重播。",
-      "题目是中考/高考真题改编，不是原卷。"
+      "题目是中考真题改编，不是原卷。"
     ],
-    "version": "1.0.0",
-    "updated": "2026-11-21",
+    "version": "1.2.0",
+    "updated": "2026-12-12",
+    "size": 0,
+    "download": false,
+    "free": true
+  },
+  {
+    "id": "wuli-senior",
+    "name": "高中物理动画课",
+    "tagline": "电磁、近代物理太抽象？动画 + 真题一起过",
+    "icon": "assets/icons/physics.svg",
+    "cover": "assets/covers/physics-senior.svg",
+    "accent": "#3f5fd6",
+    "category": "高中",
+    "tags": [
+      "物理",
+      "高中",
+      "动画",
+      "真题",
+      "高考"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/physics-senior-course/",
+    "versionUrl": "https://feifeigongzhu123.github.io/physics-senior-course/VERSION",
+    "embed": true,
+    "featured": true,
+    "description": "高中物理动画精讲，共 124 个知识点，覆盖必修与选择性必修。每个知识点有 3 步 2D 动画、语音讲解和 5 道真题改编练习，另配 50 道 2021–2025 辽宁高考真题（含 30 道原图），共 372 步动画、670 道题。",
+    "usage": [
+      {
+        "title": "选章节",
+        "text": "按必修一、必修二、选择性必修的章节进入知识点。"
+      },
+      {
+        "title": "看动画",
+        "text": "点播放，动画和语音会同步讲解受力、场和过程。"
+      },
+      {
+        "title": "做练习",
+        "text": "先做 5 道改编题，再看标了「真题」和年份的原卷题。"
+      },
+      {
+        "title": "重做错题",
+        "text": "答错可以单题重做，也能一键重做全部错题。"
+      }
+    ],
+    "tips": [
+      "真题带红色「真题」标记，注明出自哪一年，多选题需要选全。",
+      "带图的真题会显示从原卷裁出的插图。",
+      "题目是高考真题改编，不是原卷。"
+    ],
+    "version": "1.2.0",
+    "updated": "2026-12-12",
     "size": 0,
     "download": false,
     "free": true
@@ -149,6 +200,7 @@
     "name": "化学动画课",
     "tagline": "现象和反应记不住？动画 + 语音带你过一遍",
     "icon": "assets/icons/chemistry.svg",
+    "cover": "assets/covers/chemistry.svg",
     "accent": "#17a673",
     "category": "初高中通用",
     "tags": [

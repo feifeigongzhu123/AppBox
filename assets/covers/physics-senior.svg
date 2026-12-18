@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 540" width="1260" height="540" role="img" aria-label="高中物理动画课封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060d26"/>
+      <stop offset="0.42" stop-color="#112155"/>
+      <stop offset="1" stop-color="#1c3d95"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.7" cy="0.44" r="0.52">
+      <stop offset="0" stop-color="#5b8cff" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#3f5fd6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0a1330" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.35" cy="0.32" r="0.78">
+      <stop offset="0" stop-color="#fff6d0"/>
+      <stop offset="0.45" stop-color="#ffc247"/>
+      <stop offset="1" stop-color="#ff7a3d"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ee7ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fb4ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8fb4ff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050b20" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050b20" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1260" height="540" fill="url(#bg)"/>
+  <rect width="1260" height="540" fill="url(#halo)"/>
+
+  <g stroke="url(#grid)" stroke-width="1">
+    <path d="M0 108H1260M0 216H1260M0 324H1260M0 432H1260"/>
+    <path d="M140 0V540M280 0V540M420 0V540M560 0V540M700 0V540M840 0V540M980 0V540M1120 0V540"/>
+  </g>
+
+  <circle cx="930" cy="182" r="168" fill="#3d6dff" opacity="0.2" filter="url(#soft)"/>
+  <circle cx="220" cy="430" r="140" fill="#7c5cff" opacity="0.16" filter="url(#soft)"/>
+
+  <g stroke="url(#beam)" stroke-width="2.4" fill="none" opacity="0.4">
+    <path d="M60 500C240 500 340 410 452 258"/>
+    <path d="M108 528C292 528 396 438 508 286"/>
+  </g>
+
+  <g>
+    <path d="M150 442Q430 172 700 356" fill="none" stroke="#8fd7ff" stroke-width="3" stroke-dasharray="10 12" opacity="0.82" filter="url(#glow)"/>
+    <circle cx="150" cy="442" r="7" fill="#8fd7ff"/>
+    <circle cx="700" cy="356" r="7" fill="#8fd7ff"/>
+  </g>
+
+  <g transform="translate(942 250)">
+    <g transform="rotate(-18)">
+      <ellipse rx="248" ry="92" fill="none" stroke="#9dc6ff" stroke-width="2.6" opacity="0.7"/>
+      <circle cx="248" cy="0" r="8" fill="#bfe5ff" filter="url(#glow)"/>
+    </g>
+    <g transform="rotate(46)">
+      <ellipse rx="248" ry="92" fill="none" stroke="#a5b4ff" stroke-width="2.6" opacity="0.62"/>
+      <circle cx="-214" cy="0" r="7" fill="#d5dcff" filter="url(#glow)"/>
+    </g>
+    <g transform="rotate(108)">
+      <ellipse rx="248" ry="92" fill="none" stroke="#86e3ff" stroke-width="2.6" opacity="0.55"/>
+      <circle cx="158" cy="0" r="6.5" fill="#b8f3ff" filter="url(#glow)"/>
+    </g>
+    <circle r="92" fill="#ffb648" opacity="0.22" filter="url(#soft)"/>
+    <circle r="50" fill="url(#core)"/>
+    <circle cx="-14" cy="-15" r="12" fill="#fffdf3" opacity="0.72"/>
+  </g>
+
+  <g stroke="#ffd166" stroke-width="4.5" fill="none" stroke-linecap="round">
+    <path d="M392 330h158"/>
+    <path d="M534 314l20 16-20 16"/>
+  </g>
+  <text x="392" y="306" fill="#ffe6a3" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic">F</text>
+
+  <g fill="#cfe2ff" opacity="0.46" font-family="Georgia, 'Times New Roman', serif" font-style="italic">
+    <text x="82" y="122" font-size="32">F = ma</text>
+    <text x="80" y="186" font-size="24">E = ½mv²</text>
+    <text x="1082" y="470" font-size="26">λ = h/p</text>
+  </g>
+
+  <g><rect x="1078" y="46" width="132" height="46" rx="23" fill="#ffffff" opacity="0.12"/><rect x="1078" y="46" width="132" height="46" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.34"/><text x="1144" y="76" text-anchor="middle" fill="#ffffff" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" letter-spacing="3">高中</text></g>
+
+  <rect y="330" width="1260" height="210" fill="url(#fade)"/>
+
+  <text x="82" y="440" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="12">PHYSICS</text>
+  <text x="86" y="486" fill="#9dc0ff" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" letter-spacing="7">电磁 · 近代 · 实验 · 真题</text>
+</svg>
