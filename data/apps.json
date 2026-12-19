@@ -5,7 +5,7 @@
     "tagline": "分数够不够、冲稳保怎么填？用 2022–2025 录取数据查一查",
     "icon": "assets/icons/zhiyuanbao.svg",
     "accent": "#2563eb",
-    "category": "高考志愿",
+    "category": "学习成长",
     "tags": [
       "辽宁",
       "高考",
@@ -53,7 +53,7 @@
     "tagline": "大学和专业怎么选？先看学校气质，再看专业学什么",
     "icon": "assets/icons/wodedaxue.svg",
     "accent": "#4f46e5",
-    "category": "院校专业",
+    "category": "学习成长",
     "tags": [
       "大学",
       "专业",
@@ -202,7 +202,7 @@
     "icon": "assets/icons/chemistry.svg",
     "cover": "assets/covers/chemistry.svg",
     "accent": "#17a673",
-    "category": "初高中通用",
+    "category": "学习成长",
     "tags": [
       "化学",
       "初中",
@@ -251,7 +251,7 @@
     "tagline": "背了就忘、发音不准？按教材单元听读、跟读、复习",
     "icon": "assets/icons/english.svg",
     "accent": "#4f7cff",
-    "category": "初高中通用",
+    "category": "学习成长",
     "tags": [
       "英语",
       "单词",
@@ -301,7 +301,7 @@
     "tagline": "声调难、没语伴？每天 5 个词，带标准发音和间隔复习",
     "icon": "assets/icons/vietnamese.svg",
     "accent": "#e8503a",
-    "category": "语言学习",
+    "category": "学习成长",
     "tags": [
       "越南语",
       "词汇",
@@ -348,7 +348,7 @@
     "tagline": "写下一个愿望，它会变成一盏只属于你的灯",
     "icon": "assets/icons/wishwell.svg",
     "accent": "#6d5efc",
-    "category": "生活记录",
+    "category": "创作与生活",
     "tags": [
       "许愿",
       "愿望",
@@ -501,7 +501,7 @@
     "tagline": "错题拍下来，按遗忘曲线复习到会为止",
     "icon": "assets/icons/wrongnotebook.svg",
     "accent": "#c2703f",
-    "category": "学习工具",
+    "category": "学习成长",
     "tags": [
       "错题",
       "复习",
@@ -549,7 +549,7 @@
     "tagline": "设一个本地口令，日记加密只存这台手机",
     "icon": "assets/icons/dianziriji.svg",
     "accent": "#1b4a63",
-    "category": "生活记录",
+    "category": "创作与生活",
     "tags": [
       "日记",
       "加密",
@@ -598,7 +598,7 @@
     "tagline": "上传照片，做成会动的电子贺卡：9 套模板、一键文案、PNG / GIF / MP4",
     "icon": "assets/icons/lumicard.svg",
     "accent": "#6d2a7a",
-    "category": "生活记录",
+    "category": "创作与生活",
     "tags": [
       "贺卡",
       "GIF",
@@ -647,7 +647,7 @@
     "tagline": "照片或一句话，做成透明底表情包",
     "icon": "assets/icons/emojistudio.svg",
     "accent": "#f0a919",
-    "category": "创意工具",
+    "category": "创作与生活",
     "tags": [
       "表情包",
       "Emoji",
@@ -691,6 +691,59 @@
     ],
     "version": "",
     "updated": "2026-12-12",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "haomiao",
+    "name": "视频剪辑",
+    "tagline": "手机上的毫秒卡点剪辑，剪掉不要的片段直接导出",
+    "icon": "assets/icons/haomiao.svg",
+    "accent": "#0ea5e9",
+    "category": "创作与生活",
+    "tags": [
+      "视频剪辑",
+      "卡点",
+      "毫秒",
+      "去片段",
+      "手机剪辑"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/haomiao-jianji/",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "在手机上就能完成毫秒级卡点剪辑：选一段视频，在时间轴上标出要保留的区间，再圈出想删掉的片段（可以多段），预览时自动跳过删除段。支持逐帧微调、淡入淡出，可导出高画质原清晰度版本或抖音压缩版。全程在手机本地处理，视频不会上传。",
+    "usage": [
+      {
+        "title": "选择视频",
+        "text": "点「选择视频」，从相册或文件里挑一段视频；时间轴会显示总时长。"
+      },
+      {
+        "title": "标出保留区间",
+        "text": "播放或用「-1 帧 / +1 帧」定位到合适位置，点「起点 = 当前」「终点 = 当前」圈定要保留的开头到结尾。"
+      },
+      {
+        "title": "添加要删除的片段",
+        "text": "在时间轴上拖动 IN/OUT 手柄或红色删除块，圈出不要的片段后点「＋ 添加删除段」，可以加多段，也能撤销。"
+      },
+      {
+        "title": "预览和导出",
+        "text": "点「预览成片」会跳过删除段；选高画质或抖音压缩版，可开淡入淡出，再点「剪辑导出」。"
+      },
+      {
+        "title": "保存到手机",
+        "text": "导出完成后点「保存到手机」或「分享 / 存相册」。"
+      }
+    ],
+    "tips": [
+      "全程在手机上处理，视频不会上传到服务器。",
+      "时间轴可以点一下直接跳转；用 ±1 帧配合卡点更准。",
+      "长时间视频的处理速度取决于手机性能，导出时别切走页面。",
+      "手机上建议用系统浏览器打开；微信内置浏览器可能限制保存文件。"
+    ],
+    "version": "",
+    "updated": "2026-12-19",
     "size": 0,
     "download": false
   }

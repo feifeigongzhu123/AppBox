@@ -61,23 +61,27 @@
 
 ## 目前挂上的程序
 
-| 程序 | 地址 | 打开方式 |
-| --- | --- | --- |
-| 许愿池 | https://feifeigongzhu123.pythonanywhere.com/ | 新窗口（对方禁止嵌入） |
-| 志愿宝 build 1126f | https://feifeigongzhu123.github.io/zhiyuanbao/ | 站内嵌入 / 新窗口 |
-| 我的大学 2026.11 | https://feifeigongzhu123.github.io/universities/ | 站内嵌入 / 新窗口 |
-| 物理动画课 | https://feifeigongzhu123.github.io/physics-course/ | 站内嵌入 / 新窗口 |
-| 化学动画课 | https://feifeigongzhu123.github.io/chemistry-course/ | 站内嵌入 / 新窗口 |
-| 英语背单词 1.9.0 | https://feifeigongzhu123.github.io/english-daily/ | 站内嵌入 / 新窗口 |
-| 越词通 1.1.0 | https://feifeigongzhu123.github.io/viet-daily/ | 站内嵌入 / 新窗口 |
-| 多屏跑马灯 1.1.0 | https://feifeigongzhu123.github.io/led-scroller/ | 站内嵌入 / 新窗口 |
-| 灯墙 1.0.0 | https://feifeigongzhu123.github.io/light-wall/ | 站内嵌入 / 新窗口 |
-| 错题本 | https://feifeigongzhu123.github.io/wrong-notebook/ | 站内嵌入 / 新窗口 |
-| 电子日记 1.3.0 | https://feifeigongzhu123.github.io/dianzi-riji/ | 站内嵌入 / 新窗口 |
-| 电子贺卡 1.1.0 | https://feifeigongzhu123.github.io/lumicard/ | 站内嵌入 / 新窗口 |
-| 表情工坊 | https://feifeigongzhu123.github.io/emoji-studio/ | 站内嵌入 / 新窗口 |
+分类共五个：**学习成长**（志愿宝、我的大学、化学、英语背单词、越词通、错题本）、**初中**（初中物理）、**高中**（高中物理）、**创作与生活**（许愿池、电子日记、电子贺卡、表情工坊、视频剪辑）、**现场互动**（多屏跑马灯、灯墙）。筛选按钮按程序列表里首次出现的顺序排列。
 
-许愿池排在越词通之后；导航栏的「许愿」可以直接跳到它。多屏跑马灯和灯墙是最后两个。
+| 程序 | 分类 | 地址 | 打开方式 |
+| --- | --- | --- | --- |
+| 志愿宝 build 1126f | 学习成长 | https://feifeigongzhu123.github.io/zhiyuanbao/ | 站内嵌入 / 新窗口 |
+| 我的大学 2026.11 | 学习成长 | https://feifeigongzhu123.github.io/universities/ | 站内嵌入 / 新窗口 |
+| 初中物理动画课 1.2.0 | 初中 | https://feifeigongzhu123.github.io/physics-junior-course/ | 站内嵌入 / 新窗口 |
+| 高中物理动画课 1.2.0 | 高中 | https://feifeigongzhu123.github.io/physics-senior-course/ | 站内嵌入 / 新窗口 |
+| 化学动画课 1.2.0 | 学习成长 | https://feifeigongzhu123.github.io/chemistry-course/ | 站内嵌入 / 新窗口 |
+| 英语背单词 1.9.0 | 学习成长 | https://feifeigongzhu123.github.io/english-daily/ | 站内嵌入 / 新窗口 |
+| 越词通 1.1.0 | 学习成长 | https://feifeigongzhu123.github.io/viet-daily/ | 站内嵌入 / 新窗口 |
+| 许愿池 | 创作与生活 | https://feifeigongzhu123.pythonanywhere.com/ | 新窗口（对方禁止嵌入） |
+| 多屏跑马灯 1.1.0 | 现场互动 | https://feifeigongzhu123.github.io/led-scroller/ | 站内嵌入 / 新窗口 |
+| 灯墙 1.0.0 | 现场互动 | https://feifeigongzhu123.github.io/light-wall/ | 站内嵌入 / 新窗口 |
+| 错题本 | 学习成长 | https://feifeigongzhu123.github.io/wrong-notebook/ | 站内嵌入 / 新窗口 |
+| 电子日记 1.3.0 | 创作与生活 | https://feifeigongzhu123.github.io/dianzi-riji/ | 站内嵌入 / 新窗口 |
+| 电子贺卡 1.1.0 | 创作与生活 | https://feifeigongzhu123.github.io/lumicard/ | 站内嵌入 / 新窗口 |
+| 表情工坊 | 创作与生活 | https://feifeigongzhu123.github.io/emoji-studio/ | 站内嵌入 / 新窗口 |
+| 视频剪辑 | 创作与生活 | https://feifeigongzhu123.github.io/haomiao-jianji/ | 站内嵌入 / 新窗口 |
+
+许愿池排在越词通之后；导航栏的「许愿」可以直接跳到它。
 
 详情页会读取各站点的 `VERSION` 文件，自动更新显示的版本号。应用内容本身是直接嵌入原网址，
 升级部署后打开就是新版；浏览器或 Service Worker 可能缓存旧资源，站内窗口右上角有「刷新」按钮。
