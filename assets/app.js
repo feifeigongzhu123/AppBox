@@ -7,7 +7,11 @@
   'use strict';
 
   const CONFIG = window.APPBOX_CONFIG || {};
-  const APP_ALIASES = { qingyun: 'zhiyuanbao' };
+  const APP_ALIASES = {
+    qingyun: 'zhiyuanbao',
+    huaxue: 'huaxue-junior',
+    yingcitong: 'ying-junior'
+  };
   const VERSION_TTL = 5 * 60 * 1000;
 
   let apps = [];

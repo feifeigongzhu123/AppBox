@@ -42,10 +42,10 @@
       "「清除记忆」可以清掉之前保存的筛选条件。",
       "结果只作志愿参考，不是录取承诺。"
     ],
-    "updated": "2026-11-26",
+    "updated": "2026-11-29",
     "size": 0,
     "download": false,
-    "version": "build 1126f"
+    "version": "1.2.15"
   },
   {
     "id": "wodedaxue",
@@ -96,6 +96,54 @@
     "download": false
   },
   {
+    "id": "wrongnotebook",
+    "name": "错题本",
+    "tagline": "错题拍下来，AI 还原题干，按遗忘曲线复习、还能 A4 打印",
+    "icon": "assets/icons/wrongnotebook.svg",
+    "accent": "#c2703f",
+    "category": "学习成长",
+    "tags": [
+      "错题",
+      "复习",
+      "拍照识题",
+      "艾宾浩斯",
+      "学习"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/wrong-notebook/",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "纯本地 PWA 错题本：拍照（最多 4 张）后由 AI 还原干净题干、标准答案、解析、错因和知识点标签，自动归类学科；支持题目与答案分开、A4 打印（题目卷 / 答案卷 / 答题横线）、掌握度 + 1/2/4/7/15/30 天艾宾浩斯复习、标签合并和 JSON 备份。题目、图片和复习记录存在本机 IndexedDB，AI 请求从设备直接发给 DeepSeek，不依赖服务器。",
+    "usage": [
+      {
+        "title": "拍照录入",
+        "text": "在错题本里拍下题目（最多 4 张），裁剪压缩后让 AI 还原印刷体题干，自动忽略手写答案和批改痕迹。"
+      },
+      {
+        "title": "查看解析",
+        "text": "识别后查看标准答案、解析、错因、难度和知识点标签；详情页默认隐藏答案，先想再看。"
+      },
+      {
+        "title": "整理与复习",
+        "text": "按学科和标签筛选；到复习页看按艾宾浩斯安排的题目，标记掌握度并拉开下次复习间隔。"
+      },
+      {
+        "title": "打印和备份",
+        "text": "点打印图标可按题目卷、答案卷或题目+答案输出 A4；换设备前在设置里导出 JSON 备份。"
+      }
+    ],
+    "tips": [
+      "首次使用到「设置 → AI 识题 → 配置」填入 DeepSeek API Key；Key 只保存在本机浏览器，不配置时是演示模式。",
+      "数据和复习记录存在本机 IndexedDB，手机和 Pad 不自动同步，换设备前先导出备份。",
+      "AI 识别需要联网；可添加到主屏幕，离线仍可打开查看已有错题。"
+    ],
+    "version": "0.2.0",
+    "updated": "2026-12-11",
+    "size": 0,
+    "download": false
+  },
+  {
     "id": "wuli-junior",
     "name": "初中物理动画课",
     "tagline": "公式抽象、实验做不了？3 步动画把过程讲透",
@@ -141,6 +189,106 @@
     ],
     "version": "1.2.0",
     "updated": "2026-12-12",
+    "size": 0,
+    "download": false,
+    "free": true
+  },
+  {
+    "id": "huaxue-junior",
+    "name": "初中化学动画课",
+    "tagline": "微观粒子和方程式太抽象？3 步动画把反应讲清楚",
+    "icon": "assets/icons/chemistry.svg",
+    "cover": "assets/covers/chemistry-junior.svg",
+    "accent": "#0f9b72",
+    "category": "初中",
+    "tags": [
+      "化学",
+      "初中",
+      "动画",
+      "练习",
+      "中考"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/chemistry-junior-course/",
+    "versionUrl": "https://feifeigongzhu123.github.io/chemistry-junior-course/VERSION",
+    "embed": true,
+    "featured": false,
+    "description": "初中化学动画精讲，人教版九年级全册 12 个单元、33 个知识点全部接入。每个知识点 3 步 2D SVG 动画 + 语音讲解 + 5 道练习题，共 99 步动画、165 道题，适合预习和中考复习。",
+    "usage": [
+      {
+        "title": "选单元",
+        "text": "按九年级上册、下册的单元进入知识点。"
+      },
+      {
+        "title": "看动画",
+        "text": "点播放，3 步动画和语音同步讲解微观过程和反应。"
+      },
+      {
+        "title": "做练习",
+        "text": "完成 5 道题，查看逐项解析；答错可以重做。"
+      },
+      {
+        "title": "回顾",
+        "text": "已学知识点和错题记录在本机，可以随时回顾；高中内容在独立站点。"
+      }
+    ],
+    "tips": [
+      "手机端实验台可以左右滑动，讲解时会自动定位到当前区域。",
+      "学段首页可以下载整学段语音，离线也能听。",
+      "题目是真题改编，不是原卷；初中站不包含高考真题图片。"
+    ],
+    "version": "1.4.0",
+    "updated": "2026-12-18",
+    "size": 0,
+    "download": false,
+    "free": true
+  },
+  {
+    "id": "ying-junior",
+    "name": "初中英语背单词",
+    "tagline": "背了就忘、发音不准？2026 新版 5 册 814 词，听读打卡",
+    "icon": "assets/icons/english.svg",
+    "accent": "#4f7cff",
+    "category": "初中",
+    "tags": [
+      "英语",
+      "初中",
+      "外研版",
+      "2026 新版",
+      "单词",
+      "打卡"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/english-daily/junior/",
+    "versionUrl": "https://feifeigongzhu123.github.io/english-daily/junior/VERSION",
+    "embed": true,
+    "featured": false,
+    "description": "外研版 2026 新版初中英语词汇工具，内置七上、七下、八上、八下、九上 5 册 31 个单元、814 个词条。支持看单词卡、听标准发音、例句、词库连播、标记不熟/已学会和每日打卡分享；学习记录只存在本机，可添加到主屏幕离线使用。",
+    "usage": [
+      {
+        "title": "选择教材",
+        "text": "在顶部选择册和单元，词库会自动切换到当前单元。"
+      },
+      {
+        "title": "学习单词",
+        "text": "看音标、释义和例句，点播放听发音；可切换朗读模式、重复次数和字母拼读。"
+      },
+      {
+        "title": "词库连播",
+        "text": "进入词库页，按全部 / 不熟 / 已学会筛选，一键连播当前筛选的全部单词。"
+      },
+      {
+        "title": "每日打卡",
+        "text": "完成每日目标后打卡，查看连续天数、月历和可分享的总结图。"
+      }
+    ],
+    "tips": [
+      "建议用 Edge 或 Chrome，语音合成和跟读识别支持更好。",
+      "首次播放声音前先点一下页面，浏览器才允许自动播放。",
+      "学习进度保存在当前浏览器，清除站点数据会丢失；可添加到主屏幕离线使用。"
+    ],
+    "version": "2.1.0",
+    "updated": "2026-12-19",
     "size": 0,
     "download": false,
     "free": true
@@ -196,151 +344,104 @@
     "free": true
   },
   {
-    "id": "huaxue",
-    "name": "化学动画课",
-    "tagline": "现象和反应记不住？动画 + 语音带你过一遍",
+    "id": "huaxue-senior",
+    "name": "高中化学动画课",
+    "tagline": "反应原理、有机和结构记不住？动画 + 高考真题一起过",
     "icon": "assets/icons/chemistry.svg",
-    "cover": "assets/covers/chemistry.svg",
-    "accent": "#17a673",
-    "category": "学习成长",
+    "cover": "assets/covers/chemistry-senior.svg",
+    "accent": "#0d7a5f",
+    "category": "高中",
     "tags": [
       "化学",
-      "初中",
       "高中",
       "动画",
-      "练习"
+      "真题",
+      "高考"
     ],
     "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/chemistry-course/",
-    "versionUrl": "https://feifeigongzhu123.github.io/chemistry-course/VERSION",
+    "url": "https://feifeigongzhu123.github.io/chemistry-senior-course/",
+    "versionUrl": "https://feifeigongzhu123.github.io/chemistry-senior-course/VERSION",
     "embed": true,
     "featured": false,
-    "description": "初中到高三的化学动画精讲，共 78 个知识点：初中 33 点、高一 23 点、高二 8 点、高三 14 点。每个知识点有 3 步动画、语音讲解和 5 道练习题，适合预习和复习。",
+    "description": "高中化学动画精讲，覆盖高一必修、高二选择性必修、高三专题复习共 45 个知识点。每个知识点 3 步 2D SVG 动画 + 语音讲解，配 225 道改编题和 88 道 2021–2026 高考真题（带原题图和逐项解析），共 135 步动画、313 道题。",
     "usage": [
       {
-        "title": "选学段",
-        "text": "在首页选择初中、高一、高二或高三。"
+        "title": "选章节",
+        "text": "按高一必修、高二选择性必修、高三专题进入知识点。"
       },
       {
         "title": "看动画",
-        "text": "按章节进入知识点，点播放，动画和语音会逐步讲解。"
+        "text": "点播放，动画和语音同步讲解反应原理、结构和实验。"
       },
       {
         "title": "做练习",
-        "text": "完成 5 道题，查看逐项解析。"
+        "text": "先做 5 道改编题，再继续做标有「真题」和年份的高考原卷题。"
       },
       {
-        "title": "回顾",
-        "text": "已学知识点和错题会记录在本机，可以随时回顾。"
+        "title": "重做与回顾",
+        "text": "答错可以单题重做，也能一键重做全部错题；进度记录在本机。"
       }
     ],
     "tips": [
-      "手机端实验台可以左右滑动，讲解时会自动定位到当前区域。",
-      "学段首页可以下载整学段语音，离线也能听。",
-      "题目是真题改编，不是原卷。"
+      "真题带红色「真题」标记，注明年份；多选题需要选全。",
+      "带图的真题会显示从原卷裁出的插图。",
+      "初中内容在另一个独立站点，可从页面入口跳转。"
     ],
-    "version": "1.2.0",
-    "updated": "2026-11-19",
+    "version": "1.4.0",
+    "updated": "2026-12-18",
     "size": 0,
     "download": false,
     "free": true
   },
   {
-    "id": "yingcitong",
-    "name": "英语背单词",
-    "tagline": "背了就忘、发音不准？按教材单元听读、跟读、复习",
+    "id": "ying-senior",
+    "name": "高中英语背单词",
+    "tagline": "高中词汇量大、记不牢？外研版 2019 七册 2469 词听读打卡",
     "icon": "assets/icons/english.svg",
-    "accent": "#4f7cff",
-    "category": "学习成长",
+    "accent": "#3567e8",
+    "category": "高中",
     "tags": [
       "英语",
-      "单词",
+      "高中",
       "外研版",
-      "听读",
-      "跟读",
-      "复习"
+      "2019 版",
+      "单词",
+      "打卡"
     ],
     "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/english-daily/",
-    "versionUrl": "https://feifeigongzhu123.github.io/english-daily/VERSION",
+    "url": "https://feifeigongzhu123.github.io/english-daily/senior/",
+    "versionUrl": "https://feifeigongzhu123.github.io/english-daily/senior/VERSION",
     "embed": true,
     "featured": false,
-    "description": "外研版初中、高中英语词汇听读与课文跟读工具。内置 18 册、135 个单元、约 5200 个词条，把看单词、听发音、跟读、复习和每日打卡放在一个页面里；学习记录只保存在本机。",
+    "description": "外研版 2019 高中英语词汇工具，内置必修和选择性必修 7 册、2469 个词条。支持看单词卡、听标准发音、例句、词库连播、标记不熟/已学会和每日打卡分享；学习记录只存在本机，可添加到主屏幕离线使用。",
     "usage": [
       {
         "title": "选择教材",
-        "text": "在顶部选择学段、册和单元，词库会自动切换。"
+        "text": "在顶部选择册和单元，词库会自动切换到当前单元。"
       },
       {
         "title": "学习单词",
-        "text": "看单词卡上的音标、释义和例句，点播放听发音，也可以跟读。"
+        "text": "看音标、释义和例句，点播放听发音；可切换朗读模式、重复次数和字母拼读。"
       },
       {
-        "title": "复习自测",
-        "text": "进入复习页，用「听音选义」「看词选义」或「看义拼写」自测，答错的词会进入错词本。"
+        "title": "词库连播",
+        "text": "进入词库页，按全部 / 不熟 / 已学会筛选，一键连播当前筛选的全部单词。"
       },
       {
         "title": "每日打卡",
-        "text": "完成每日学习目标后打卡，查看连续天数、月历和里程碑。"
+        "text": "完成每日目标后打卡，查看连续天数、月历和可分享的总结图。"
       }
     ],
     "tips": [
       "建议用 Edge 或 Chrome，语音合成和跟读识别支持更好。",
       "首次播放声音前先点一下页面，浏览器才允许自动播放。",
-      "学习进度保存在当前浏览器，清除站点数据会丢失。"
+      "学习进度保存在当前浏览器，清除站点数据会丢失；可添加到主屏幕离线使用。"
     ],
-    "version": "1.9.0",
-    "updated": "2026-11-19",
+    "version": "2.1.0",
+    "updated": "2026-12-19",
     "size": 0,
     "download": false,
     "free": true
-  },
-  {
-    "id": "yuecitong",
-    "name": "越词通",
-    "tagline": "声调难、没语伴？每天 5 个词，带标准发音和间隔复习",
-    "icon": "assets/icons/vietnamese.svg",
-    "accent": "#e8503a",
-    "category": "学习成长",
-    "tags": [
-      "越南语",
-      "词汇",
-      "发音",
-      "间隔复习"
-    ],
-    "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/viet-daily/",
-    "versionUrl": "https://feifeigongzhu123.github.io/viet-daily/VERSION",
-    "embed": true,
-    "featured": true,
-    "description": "每天学几个越南语单词的 PWA。内置 1016 个词，配河内音 IPA、近似读音、越南语例句和 2077 条音频；按间隔重复安排每日计划，可安装到安卓桌面离线使用。",
-    "usage": [
-      {
-        "title": "打开今日计划",
-        "text": "按提示先复习到期的词，再学习今天的新词。"
-      },
-      {
-        "title": "看词听音",
-        "text": "听标准发音，跟读，注意声调和拼写。"
-      },
-      {
-        "title": "标记掌握",
-        "text": "选「记住了」或「还不熟」，系统会安排下次复习时间。"
-      },
-      {
-        "title": "查看进度",
-        "text": "在「我的」里查看连续学习天数、已学和待复习。"
-      }
-    ],
-    "tips": [
-      "默认每天 5 个词，可在设置里改成 3 / 5 / 8 个。",
-      "中文谐音只能辅助，发音以音频和 IPA 为准。",
-      "安装到手机桌面后可离线使用。"
-    ],
-    "version": "1.1.0",
-    "updated": "2026-11-19",
-    "size": 0,
-    "download": false
   },
   {
     "id": "wishwell",
@@ -386,160 +487,6 @@
     ],
     "version": "",
     "updated": "2026-12-04",
-    "size": 0,
-    "download": false
-  },
-  {
-    "id": "ledscroll",
-    "name": "多屏跑马灯",
-    "tagline": "几台手机拼成一块大屏，一起滚动一句话",
-    "icon": "assets/icons/ledscroll.svg",
-    "accent": "#ff9f1a",
-    "category": "现场互动",
-    "tags": [
-      "跑马灯",
-      "多屏",
-      "弹幕",
-      "应援",
-      "LED"
-    ],
-    "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/led-scroller/",
-    "versionUrl": "https://feifeigongzhu123.github.io/led-scroller/VERSION",
-    "embed": true,
-    "featured": false,
-    "free": true,
-    "description": "把几台手机拼成一块大屏，所有屏幕一起滚动同一句话。不用电脑、不用装 App，各手机联网即可，不要求同一个 Wi-Fi。一台当主控创建房间，其余手机点「显示屏」加入，就自动排到队尾。",
-    "usage": [
-      {
-        "title": "一台当主控",
-        "text": "选「主控」，创建房间，拿到房间号或二维码。"
-      },
-      {
-        "title": "其余手机加入",
-        "text": "其他手机打开同一网址，选「显示屏」，输入房间号或扫码，就自动排队。"
-      },
-      {
-        "title": "输入文字",
-        "text": "在主控里填写要滚动的那句话，所有屏幕一起滚动。按手机摆放顺序排好屏号，第 1 屏在最左。"
-      },
-      {
-        "title": "调整样式",
-        "text": "选滑动或淡入淡出、字体风格、每屏字数（1–4 字）、字号，以及黑白、红 LED、黄灯、绿端子、霓虹、白纸等配色。"
-      },
-      {
-        "title": "对齐节奏",
-        "text": "个别屏慢半拍，就在那台的 ⚙ 里用时间微调，每档 50ms，最大 ±2000ms。"
-      }
-    ],
-    "tips": [
-      "主控手机请保持亮屏；锁屏后各屏仍继续滚动，但改字会暂停。",
-      "「重新排队」之后，各屏要按物理顺序各点一下屏幕重新入列。",
-      "手机横屏、字号调大，效果更像真的 LED 大屏。"
-    ],
-    "version": "1.1.0",
-    "updated": "2026-12-09",
-    "size": 0,
-    "download": false
-  },
-  {
-    "id": "lightwall",
-    "name": "灯墙",
-    "tagline": "全场手机一起亮、一起闪、一起刷弹幕",
-    "icon": "assets/icons/lightwall.svg",
-    "accent": "#ff4fa3",
-    "category": "现场互动",
-    "tags": [
-      "应援",
-      "灯牌",
-      "弹幕",
-      "现场",
-      "气氛"
-    ],
-    "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/light-wall/",
-    "embed": true,
-    "featured": false,
-    "free": true,
-    "description": "把全场的手机变成一面灯墙：一起亮、一起呼吸、一起闪，也可以切成弹幕墙全场刷弹幕。一台手机当主控控制颜色和节奏，其他人扫码加入当观众。不用电脑，各手机联网即可。",
-    "usage": [
-      {
-        "title": "一台当主控",
-        "text": "选「主控」，创建房间，拿到房间号或二维码。"
-      },
-      {
-        "title": "其他人当观众",
-        "text": "其他手机打开同一网址，选「观众」，扫码或输号加入，就变成一盏灯。"
-      },
-      {
-        "title": "选模式",
-        "text": "「应援灯」全场同色同步呼吸或闪烁；「弹幕墙」黑底滚动弹幕。"
-      },
-      {
-        "title": "调节效果",
-        "text": "可以改颜色、效果（常亮/呼吸/闪烁/波浪/彩虹流动/随机闪/跟节拍）、速度、BPM 和亮度。"
-      },
-      {
-        "title": "发弹幕",
-        "text": "主控或观众都能发，每条最多 40 字，发送后会出现在全场每台手机上。"
-      }
-    ],
-    "tips": [
-      "勾选「本机也显示」，主控手机也能当一盏灯或一块弹幕屏。",
-      "现场人多时，先把所有手机加入再统一亮起，效果更整齐。",
-      "手机亮度调到最高、关掉自动锁屏。"
-    ],
-    "version": "1.0.0",
-    "updated": "2026-12-09",
-    "size": 0,
-    "download": false,
-    "versionUrl": "https://feifeigongzhu123.github.io/light-wall/VERSION"
-  },
-  {
-    "id": "wrongnotebook",
-    "name": "错题本",
-    "tagline": "错题拍下来，按遗忘曲线复习到会为止",
-    "icon": "assets/icons/wrongnotebook.svg",
-    "accent": "#c2703f",
-    "category": "学习成长",
-    "tags": [
-      "错题",
-      "复习",
-      "拍照识题",
-      "艾宾浩斯",
-      "学习"
-    ],
-    "kind": "web",
-    "url": "https://feifeigongzhu123.github.io/wrong-notebook/",
-    "embed": true,
-    "featured": false,
-    "free": true,
-    "description": "私人错题本：把错题拍下来，自动识题、拆解解答、打上标签，再按艾宾浩斯遗忘曲线安排复习。首页看整体，错题本按标签翻，复习页到点提醒你该回顾哪几道。",
-    "usage": [
-      {
-        "title": "拍照录入",
-        "text": "在错题本里拍下题目，识别后可以补上答案和自己的错因。"
-      },
-      {
-        "title": "自动整理",
-        "text": "系统会拆解解答并打标签，方便按知识点、科目分类查看。"
-      },
-      {
-        "title": "按曲线复习",
-        "text": "到复习页看今天该回顾的题，标记掌握程度，下次间隔会自动拉长。"
-      },
-      {
-        "title": "设置",
-        "text": "在「设置」里调整偏好，也可以把它安装到主屏幕当独立应用用。"
-      }
-    ],
-    "tips": [
-      "拍照识题和解答依赖网络，识别不准时建议手动补充答案。",
-      "错题数据存在你自己的浏览器里，清除站点数据前先导出备份。",
-      "每天固定看一次复习页，比攒到周末一起看更有效。"
-    ],
-    "version": "",
-    "updated": "2026-12-11",
     "size": 0,
     "download": false
   },
@@ -689,8 +636,8 @@
       "动漫转换模型较大（吉卜力约 4MB、2D 动漫约 8.6MB），首次要在手机上下载，转换时别锁屏。",
       "建议用系统浏览器（Safari / Chrome）打开，微信内置浏览器可能限制下载。"
     ],
-    "version": "",
-    "updated": "2026-12-12",
+    "version": "1.11.0",
+    "updated": "2026-12-11",
     "size": 0,
     "download": false
   },
@@ -744,6 +691,163 @@
     ],
     "version": "",
     "updated": "2026-12-19",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "ledscroll",
+    "name": "多屏跑马灯",
+    "tagline": "几台手机拼成一块大屏，一起滚动一句话",
+    "icon": "assets/icons/ledscroll.svg",
+    "accent": "#ff9f1a",
+    "category": "现场互动",
+    "tags": [
+      "跑马灯",
+      "多屏",
+      "弹幕",
+      "应援",
+      "LED"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/led-scroller/",
+    "versionUrl": "https://feifeigongzhu123.github.io/led-scroller/VERSION",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "把几台手机拼成一块大屏，所有屏幕一起滚动同一句话。不用电脑、不用装 App，各手机联网即可，不要求同一个 Wi-Fi。一台当主控创建房间，其余手机点「显示屏」加入，就自动排到队尾。",
+    "usage": [
+      {
+        "title": "一台当主控",
+        "text": "选「主控」，创建房间，拿到房间号或二维码。"
+      },
+      {
+        "title": "其余手机加入",
+        "text": "其他手机打开同一网址，选「显示屏」，输入房间号或扫码，就自动排队。"
+      },
+      {
+        "title": "输入文字",
+        "text": "在主控里填写要滚动的那句话，所有屏幕一起滚动。按手机摆放顺序排好屏号，第 1 屏在最左。"
+      },
+      {
+        "title": "调整样式",
+        "text": "选滑动或淡入淡出、字体风格、每屏字数（1–4 字）、字号，以及黑白、红 LED、黄灯、绿端子、霓虹、白纸等配色。"
+      },
+      {
+        "title": "对齐节奏",
+        "text": "个别屏慢半拍，就在那台的 ⚙ 里用时间微调，每档 50ms，最大 ±2000ms。"
+      }
+    ],
+    "tips": [
+      "主控手机请保持亮屏；锁屏后各屏仍继续滚动，但改字会暂停。",
+      "「重新排队」之后，各屏要按物理顺序各点一下屏幕重新入列。",
+      "手机横屏、字号调大，效果更像真的 LED 大屏。"
+    ],
+    "version": "1.1.0",
+    "updated": "2026-12-09",
+    "size": 0,
+    "download": false
+  },
+  {
+    "id": "lightwall",
+    "name": "灯墙",
+    "tagline": "全场手机一起亮、一起闪、一起刷弹幕",
+    "icon": "assets/icons/lightwall.svg",
+    "accent": "#ff4fa3",
+    "category": "现场互动",
+    "tags": [
+      "应援",
+      "灯牌",
+      "弹幕",
+      "现场",
+      "气氛"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/light-wall/",
+    "embed": true,
+    "featured": false,
+    "free": true,
+    "description": "把全场的手机变成一面灯墙：一起亮、一起呼吸、一起闪，也可以切成弹幕墙全场刷弹幕。一台手机当主控控制颜色和节奏，其他人扫码加入当观众。不用电脑，各手机联网即可。",
+    "usage": [
+      {
+        "title": "一台当主控",
+        "text": "选「主控」，创建房间，拿到房间号或二维码。"
+      },
+      {
+        "title": "其他人当观众",
+        "text": "其他手机打开同一网址，选「观众」，扫码或输号加入，就变成一盏灯。"
+      },
+      {
+        "title": "选模式",
+        "text": "「应援灯」全场同色同步呼吸或闪烁；「弹幕墙」黑底滚动弹幕。"
+      },
+      {
+        "title": "调节效果",
+        "text": "可以改颜色、效果（常亮/呼吸/闪烁/波浪/彩虹流动/随机闪/跟节拍）、速度、BPM 和亮度。"
+      },
+      {
+        "title": "发弹幕",
+        "text": "主控或观众都能发，每条最多 40 字，发送后会出现在全场每台手机上。"
+      }
+    ],
+    "tips": [
+      "勾选「本机也显示」，主控手机也能当一盏灯或一块弹幕屏。",
+      "现场人多时，先把所有手机加入再统一亮起，效果更整齐。",
+      "手机亮度调到最高、关掉自动锁屏。"
+    ],
+    "version": "1.0.0",
+    "updated": "2026-12-09",
+    "size": 0,
+    "download": false,
+    "versionUrl": "https://feifeigongzhu123.github.io/light-wall/VERSION"
+  },
+  {
+    "id": "yuecitong",
+    "name": "越词通",
+    "tagline": "声调难、没语伴？每天 5 个词，带标准发音和间隔复习",
+    "icon": "assets/icons/vietnamese.svg",
+    "accent": "#e8503a",
+    "category": "其他",
+    "tags": [
+      "越南语",
+      "词汇",
+      "发音",
+      "间隔复习"
+    ],
+    "kind": "web",
+    "url": "https://feifeigongzhu123.github.io/viet-daily/",
+    "versionUrl": "https://feifeigongzhu123.github.io/viet-daily/VERSION",
+    "embed": true,
+    "featured": true,
+    "description": "每天学几个越南语单词的 PWA。当前词库 1232 个词：501 个《越南语123》A 级教材词 + 731 个通用高频词，配河内音 IPA、近似读音、越南语例句和 2657 条音频；按间隔重复安排每日计划，新增语法页（60 条句型）和 1232 词词库连播，可安装到安卓桌面离线使用。",
+    "usage": [
+      {
+        "title": "打开今日计划",
+        "text": "按提示先复习到期的词，再学习今天的新词；默认每天 5 个，可在设置里改成 3 / 5 / 8 个。"
+      },
+      {
+        "title": "看词听音",
+        "text": "看拼写、IPA、近似读音和例句，听标准发音；也支持 0.7× 慢速。"
+      },
+      {
+        "title": "标记掌握",
+        "text": "选「记住了」或「还不熟」，系统会按 3、7、15、30、60、120、240 天安排下次复习。"
+      },
+      {
+        "title": "语法和语音",
+        "text": "在「语法」页按课次学 60 条句型，在「语音」页学元音、辅音和 6 个声调。"
+      },
+      {
+        "title": "词库连播",
+        "text": "在「词库」按教材课次、首字母、不熟或已学会分组，一键按显示顺序连播。"
+      }
+    ],
+    "tips": [
+      "词库包含 A 级教材 1–16 课全部生词与扩展词，以及 731 个通用高频词；教材词按课次分组。",
+      "2657 条音频已随应用缓存，安装到桌面后可离线学习。",
+      "学习记录只保存在当前浏览器，不上传服务器。"
+    ],
+    "version": "1.3.0",
+    "updated": "2026-12-18",
     "size": 0,
     "download": false
   }

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 540" width="1260" height="540" role="img" aria-label="高中化学动画课封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03110f"/>
+      <stop offset="0.45" stop-color="#0a3a33"/>
+      <stop offset="1" stop-color="#0f6b52"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.72" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#3ce0a8" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#14a37a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#04130f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ff0c0" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#12a97e" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcfff4" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#8ff2d4" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dffd8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#7dffd8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#02100c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#02100c" stop-opacity="0.74"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1260" height="540" fill="url(#bg)"/>
+  <rect width="1260" height="540" fill="url(#halo)"/>
+
+  <g stroke="url(#grid)" stroke-width="1">
+    <path d="M0 108H1260M0 216H1260M0 324H1260M0 432H1260"/>
+    <path d="M140 0V540M280 0V540M420 0V540M560 0V540M700 0V540M840 0V540M980 0V540M1120 0V540"/>
+  </g>
+
+  <circle cx="950" cy="196" r="180" fill="#1fd6a0" opacity="0.16" filter="url(#soft)"/>
+  <circle cx="250" cy="440" r="140" fill="#3ce0a8" opacity="0.12" filter="url(#soft)"/>
+
+  <!-- 分子结构 -->
+  <g transform="translate(1104 118)" stroke="#9bffe4" stroke-width="2.4" fill="none" opacity="0.62">
+    <path d="M0 0L-42 30M0 0L42 26M0 0L4 48"/>
+    <circle cx="0" cy="0" r="10" fill="#e9fff9" stroke="none"/>
+    <circle cx="-42" cy="30" r="7" fill="#9bffe4" stroke="none"/>
+    <circle cx="42" cy="26" r="7" fill="#9bffe4" stroke="none"/>
+    <circle cx="4" cy="48" r="7" fill="#9bffe4" stroke="none"/>
+  </g>
+
+  <!-- 锥形瓶 -->
+  <g transform="translate(876 300)">
+    <circle r="128" fill="#31e6b4" opacity="0.18" filter="url(#soft)"/>
+    <path d="M-30 -118h60v52l92 158a44 44 0 0 1-40 64h-164a44 44 0 0 1-40-64l92-158z" fill="url(#liquid)" opacity="0.24"/>
+    <path d="M-30 -118h60v52l92 158a44 44 0 0 1-40 64h-164a44 44 0 0 1-40-64l92-158z" fill="none" stroke="url(#glass)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-24 -118h48" stroke="url(#glass)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-72 34h144" stroke="#bafff0" stroke-width="2" opacity="0.35"/>
+    <!-- 液面与气泡 -->
+    <path d="M-84 66h168a34 34 0 0 1-30 46h-108a34 34 0 0 1-30-46z" fill="url(#liquid)" opacity="0.72"/>
+    <g fill="#eafff9" opacity="0.9">
+      <circle cx="-34" cy="86" r="7"/>
+      <circle cx="4" cy="96" r="9"/>
+      <circle cx="42" cy="82" r="5.5"/>
+      <circle cx="-10" cy="64" r="4.5" opacity="0.75"/>
+    </g>
+    <g fill="#d8fff2" opacity="0.7" filter="url(#glow)">
+      <circle cx="-58" cy="-46" r="6"/>
+      <circle cx="-12" cy="-78" r="4.5"/>
+      <circle cx="34" cy="-30" r="5"/>
+      <circle cx="10" cy="-108" r="3.6"/>
+    </g>
+    <path d="M-56 -70v96" stroke="#ffffff" stroke-width="3" opacity="0.28" stroke-linecap="round"/>
+  </g>
+
+  <!-- 试管 -->
+  <g transform="translate(706 344) rotate(24)">
+    <rect x="-22" y="-96" width="44" height="176" rx="22" fill="#31e6b4" opacity="0.18"/>
+    <rect x="-22" y="-96" width="44" height="176" rx="22" fill="none" stroke="url(#glass)" stroke-width="4.5"/>
+    <path d="M-20 6h40v52a20 20 0 0 1-40 0z" fill="url(#liquid)" opacity="0.75"/>
+    <circle cx="0" cy="-52" r="5" fill="#eafff9" opacity="0.8"/>
+  </g>
+
+  <g><rect x="1078" y="46" width="132" height="46" rx="23" fill="#ffffff" opacity="0.12"/><rect x="1078" y="46" width="132" height="46" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.34"/><text x="1144" y="76" text-anchor="middle" fill="#ffffff" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" letter-spacing="3">高中化学</text></g>
+
+  <rect y="330" width="1260" height="210" fill="url(#fade)"/>
+
+  <text x="82" y="440" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="9">CHEMISTRY</text>
+  <text x="86" y="486" fill="#9bf0d6" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" letter-spacing="7">物质 · 反应 · 实验</text>
+</svg>
